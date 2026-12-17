@@ -13,16 +13,20 @@ from __future__ import annotations
 from space.registry import make_compat_delegates
 
 _DELEGATED = (
+	"clear_site_cache",
 	"create_site",
 	"delete_site",
 	"get_job",
 	"get_site",
+	"install_app",
 	"list_catalog",
 	"list_sites",
 	"list_subscriptions",
 	"monitoring_summary",
 	"resume_site",
 	"suspend_site",
+	"uninstall_app",
+	"update_site",
 )
 
 globals().update(make_compat_delegates("v1", _DELEGATED))
